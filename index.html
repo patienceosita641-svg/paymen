@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zento - Secure Payment</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Zento Marketplace</h1>
+            <p>Secure Payment Portal</p>
+        </header>
+        
+        <main>
+            <div class="payment-container">
+                <!-- Order Section -->
+                <section class="order-section">
+                    <h2><i class="fas fa-shopping-cart"></i> Order Summary</h2>
+                    <div class="cart-summary">
+                        <div class="cart-item">
+                            <img src="https://i.imgur.com/5e5W5rL.jpg" alt="Handcrafted Ceramic Mug" class="product-thumbnail">
+                            <div class="item-details">
+                                <h3>Handcrafted Ceramic Mug</h3>
+                                <p>By <a href="seller-profile.html">Artisan Pottery Studio</a></p>
+                                <div class="quantity-price">
+                                    <button class="qty-btn">-</button>
+                                    <span class="quantity">2</span>
+                                    <button class="qty-btn">+</button>
+                                    <span class="price">$24.99 each</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="cart-item">
+                            <img src="https://i.imgur.com/8JQ9H4n.jpg" alt="Wooden Cutting Board" class="product-thumbnail">
+                            <div class="item-details">
+                                <h3>Wooden Cutting Board</h3>
+                                <p>By <a href="seller-profile.html">Rustic Woodworks</a></p>
+                                <div class="quantity-price">
+                                    <button class="qty-btn">-</button>
+                                    <span class="quantity">1</span>
+                                    <button class="qty-btn">+</button>
+                                    <span class="price">$39.99 each</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="cost-breakdown">
+                        <div class="cost-row">
+                            <span>Subtotal</span>
+                            <span>$89.97</span>
+                        </div>
+                        <div class="cost-row">
+                            <span>Shipping</span>
+                            <span>$8.99</span>
+                        </div>
+                        <div class="cost-row">
+                            <span>Taxes</span>
+                            <span>$7.20</span>
+                        </div>
+                        <div class="cost-row total">
+                            <span>Total</span>
+                            <span>$106.16</span>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Shipping Section -->
+                <section class="shipping-section">
+                    <h2><i class="fas fa-truck"></i> Shipping Information</h2>
+                    <form class="shipping-form">
+                        <div class="form-group">
+                            <label for="fullname">Full Name</label>
+                            <input type="text" id="fullname" name="fullname" required placeholder="Enter your full name">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="street">Street Address</label>
+                            <input type="text" id="street" name="street" required placeholder="Street address">
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">City</label>
+                                <input type="text" id="city" name="city" required placeholder="City">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="postal">Postal Code</label>
+                                <input type="text" id="postal" name="postal" required placeholder="Postal code">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="country">Country</label>
+                            <select id="country" name="country" required>
+                                <option value="">Select Country</option>
+                                <option value="us">United States</option>
+                                <option value="ca">Canada</option>
+                                <option value="uk">United Kingdom</option>
+                                <option value="au">Australia</option>
+                                <option value="de">Germany</option>
+                                <option value="fr">France</option>
+                                <option value="jp">Japan</option>
+                            </select>
+                        </div>
+                        
+                        <div class="delivery-options">
+                            <h3>Delivery Method</h3>
+                            <div class="radio-group">
+                                <label class="radio-option">
+                                    <input type="radio" name="delivery" value="standard" checked>
+                                    <span class="radio-label">
+                                        Standard Delivery
+                                        <span class="delivery-info">5-7 business days - Free</span>
+                                    </span>
+                                </label>
+                                
+                                <label class="radio-option">
+                                    <input type="radio" name="delivery" value="express">
+                                    <span class="radio-label">
+                                        Express Delivery
+                                        <span class="delivery-info">$9.99 - 2-3 business days</span>
+                                    </span>
+                                </label>
+                                
+                                <label class="radio-option">
+                                    <input type="radio" name="delivery" value="pickup">
+                                    <span class="radio-label">
+                                        Local Pickup
+                                        <span class="delivery-info">Tomorrow, 3:00 PM - Free</span>
+                                    </span>
+                                </label>
+                            </div>
+                        </div>
+                    </form>
+                </section>
+                
+                <!-- Payment Section -->
+                <section class="payment-section">
+                    <h2><i class="fas fa-credit-card"></i> Payment Information</h2>
+                    <div class="payment-methods">
+                        <div class="tabs">
+                            <button class="tab active" data-tab="card">Card</button>
+                            <button class="tab" data-tab="digital">Digital Wallet</button>
+                            <button class="tab" data-tab="local">Local Payment</button>
+                        </div>
+                        
+                        <div class="tab-content active" id="card-content">
+                            <form class="card-form">
+                                <div class="form-group">
+                                    <label for="card-number">Card Number</label>
+                                    <input type="text" id="card-number" name="card-number" placeholder="1234 5678 9012 3456" required>
+                                </div>
+                                
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="expiry">Expiry Date</label>
+                                        <input type="text" id="expiry" name="expiry" placeholder="MM/YY" required>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="cvv">CVV</label>
+                                        <input type="text" id="cvv" name="cvv" placeholder="123" required>
+                                    </div>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="card-name">Name on Card</label>
+                                    <input type="text" id="card-name" name="card-name" required placeholder="Name as it appears on card">
+                                </div>
+                            </form>
+                        </div>
+                        
+                        <div class="tab-content" id="digital-content">
+                            <div class="digital-wallets">
+                                <button class="wallet-btn paypal">
+                                    <i class="fab fa-paypal"></i>
+                                    <span>Pay with PayPal</span>
+                                </button>
+                                <button class="wallet-btn apple-pay">
+                                    <i class="fab fa-apple"></i>
+                                    <span>Pay with Apple Pay</span>
+                                </button>
+                                <button class="wallet-btn google-pay">
+                                    <i class="fab fa-google"></i>
+                                    <span>Pay with Google Pay</span>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="tab-content" id="local-content">
+                            <div class="local-payments">
+                                <button class="local-btn">
+                                    <i class="fas fa-mobile-alt"></i>
+                                    <span>Mobile Money</span>
+                                </button>
+                                <button class="local-btn">
+                                    <i class="fas fa-university"></i>
+                                    <span>Bank Transfer</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bnpl-option">
+                        <label class="checkbox-option">
+                            <input type="checkbox" name="bnpl">
+                            <span class="checkbox-label">
+                                Enable Buy Now, Pay Later
+                                <span class="bnpl-info">4 interest-free payments of $26.54</span>
+                            </span>
+                        </label>
+                    </div>
+                </section>
+                
+                <!-- Security Section -->
+                <section class="security-section">
+                    <h2><i class="fas fa-shield-alt"></i> Security & Trust</h2>
+                    <div class="security-info">
+                        <div class="security-item">
+                            <span class="security-icon"><i class="fas fa-lock"></i></span>
+                            <span>Your connection is secure (SSL Encryption)</span>
+                        </div>
+                        <div class="security-item">
+                            <span class="security-icon"><i class="fas fa-certificate"></i></span>
+                            <span>PCI-DSS Compliant Payment Processing</span>
+                        </div>
+                        <div class="security-item">
+                            <span class="security-icon"><i class="fas fa-eye"></i></span>
+                            <span>Fraud Detection & 3D Secure Verification</span>
+                        </div>
+                    </div>
+                    <p class="policy-link"><a href="refund-policy.html">Refund & Return Policy</a></p>
+                </section>
+                
+                <!-- Transparency Section -->
+                <section class="transparency-section">
+                    <h2><i class="fas fa-user-circle"></i> Seller Information</h2>
+                    <div class="seller-info">
+                        <div class="seller">
+                            <h3><a href="seller-profile.html">Artisan Pottery Studio</a></h3>
+                            <p>⭐ 4.8 (127 reviews)</p>
+                            <p>Member since 2020</p>
+                        </div>
+                        <div class="seller">
+                            <h3><a href="seller-profile.html">Rustic Woodworks</a></h3>
+                            <p>⭐ 4.9 (89 reviews)</p>
+                            <p>Member since 2019</p>
+                        </div>
+                    </div>
+                    
+                    <div class="commission-info">
+                        <p>Zento Marketplace Commission: $5.31 (5% of total)</p>
+                    </div>
+                    
+                    <div class="support-contact">
+                        <h3>Need Help?</h3>
+                        <p><i class="fas fa-phone"></i> Customer Support: +1 (800) 123-ZENTO</p>
+                        <p><i class="fas fa-envelope"></i> Email: support@zento-marketplace.com</p>
+                        <p><i class="fas fa-comments"></i> Live Chat: Available 24/7</p>
+                    </div>
+                </section>
+                
+                <!-- Marketplace Section -->
+                <section class="marketplace-section">
+                    <h2><i class="fas fa-globe-americas"></i> International Services</h2>
+                    <div class="international-info">
+                        <div class="currency-conversion">
+                            <p>Display Currency: USD ($)</p>
+                            <p>Original Price in EUR: €95.20</p>
+                        </div>
+                        
+                        <div class="tax-handling">
+                            <p>Tax/VAT Applied Based on Your Location: United States</p>
+                            <p>VAT Number (if applicable): Not Required</p>
+                        </div>
+                    </div>
+                    
+                    <div class="split-payment">
+                        <h3>Payment Distribution</h3>
+                        <div class="payment-breakdown">
+                            <div class="payment-item">
+                                <span>Artisan Pottery Studio</span>
+                                <span>$44.98</span>
+                            </div>
+                            <div class="payment-item">
+                                <span>Rustic Woodworks</span>
+                                <span>$39.99</span>
+                            </div>
+                            <div class="payment-item platform">
+                                <span>Zento Platform Fee</span>
+                                <span>$5.31</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Final Confirmation -->
+                <section class="confirmation-section">
+                    <div class="final-total">
+                        <h2>Total to Pay: $106.16</h2>
+                    </div>
+                    <button class="pay-now-btn"><i class="fas fa-check-circle"></i> Pay Now</button>
+                    <p class="secure-notice">Your payment information is securely encrypted and processed.</p>
+                </section>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2023 Zento Marketplace. All rights reserved.</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

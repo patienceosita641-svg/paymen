@@ -1,0 +1,806 @@
+/* Base styles - Futuristic Design */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: #e0e0ff;
+    line-height: 1.6;
+    min-height: 100vh;
+    background-attachment: fixed;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+header {
+    text-align: center;
+    padding: 30px 0;
+    margin-bottom: 30px;
+    border-bottom: 1px solid rgba(100, 100, 255, 0.3);
+    background: rgba(10, 10, 40, 0.7);
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(100, 100, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+header h1 {
+    color: #00eeff;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px rgba(0, 238, 255, 0.7);
+    letter-spacing: 1px;
+}
+
+header p {
+    color: #a0a0ff;
+    font-size: 1.3rem;
+    text-shadow: 0 0 5px rgba(160, 160, 255, 0.5);
+}
+
+.payment-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+@media (min-width: 768px) {
+    .payment-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+section {
+    background: rgba(20, 20, 50, 0.8);
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+    border: 1px solid rgba(100, 100, 255, 0.18);
+    backdrop-filter: blur(4px);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(100, 100, 255, 0.4);
+}
+
+section h2 {
+    color: #00eeff;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(100, 100, 255, 0.3);
+    font-size: 1.6rem;
+    text-shadow: 0 0 8px rgba(0, 238, 255, 0.5);
+}
+
+section h2 i {
+    margin-right: 12px;
+    color: #00eeff;
+    text-shadow: 0 0 8px rgba(0, 238, 255, 0.7);
+}
+
+/* Order Section - Futuristic */
+.cart-item {
+    display: flex;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(100, 100, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.cart-item:hover {
+    background: rgba(40, 40, 80, 0.5);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+.product-thumbnail {
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+    object-fit: cover;
+    margin-right: 15px;
+    border: 2px solid rgba(100, 100, 255, 0.3);
+    box-shadow: 0 0 10px rgba(100, 100, 255, 0.2);
+}
+
+.item-details h3 {
+    margin-bottom: 5px;
+    font-size: 1.2rem;
+    color: #ffffff;
+}
+
+.item-details p {
+    color: #a0a0ff;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.item-details a {
+    color: #00eeff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.item-details a:hover {
+    text-decoration: underline;
+    text-shadow: 0 0 8px rgba(0, 238, 255, 0.7);
+}
+
+.quantity-price {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.qty-btn {
+    background: rgba(40, 40, 80, 0.7);
+    border: 1px solid rgba(100, 100, 255, 0.3);
+    width: 35px;
+    height: 35px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #00eeff;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 5px rgba(100, 100, 255, 0.2);
+}
+
+.qty-btn:hover {
+    background: rgba(60, 60, 120, 0.9);
+    box-shadow: 0 0 15px rgba(100, 100, 255, 0.4);
+    transform: scale(1.1);
+}
+
+.quantity {
+    font-weight: bold;
+    min-width: 25px;
+    text-align: center;
+    color: #00eeff;
+    font-size: 1.1rem;
+}
+
+.price {
+    margin-left: auto;
+    font-weight: 500;
+    color: #00ffaa;
+    text-shadow: 0 0 5px rgba(0, 255, 170, 0.5);
+}
+
+.cost-breakdown {
+    margin-top: 25px;
+    background: rgba(30, 30, 60, 0.6);
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid rgba(100, 100, 255, 0.2);
+}
+
+.cost-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+}
+
+.cost-row.total {
+    font-weight: bold;
+    font-size: 1.3rem;
+    border-top: 2px solid rgba(100, 100, 255, 0.3);
+    margin-top: 10px;
+    padding-top: 15px;
+    color: #00eeff;
+}
+
+/* Shipping Section - Futuristic */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #a0a0ff;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid rgba(100, 100, 255, 0.3);
+    border-radius: 8px;
+    font-size: 1rem;
+    background: rgba(30, 30, 60, 0.7);
+    color: #ffffff;
+    transition: all 0.3s ease;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #00eeff;
+    box-shadow: 0 0 15px rgba(0, 238, 255, 0.4);
+}
+
+.delivery-options {
+    margin-top: 25px;
+    padding: 15px;
+    background: rgba(30, 30, 60, 0.6);
+    border-radius: 10px;
+    border: 1px solid rgba(100, 100, 255, 0.2);
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.radio-option {
+    display: flex;
+    align-items: flex-start;
+    cursor: pointer;
+    padding: 12px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.radio-option:hover {
+    background: rgba(40, 40, 80, 0.5);
+}
+
+.radio-option input {
+    margin-top: 5px;
+    margin-right: 12px;
+    accent-color: #00eeff;
+}
+
+.radio-label {
+    display: flex;
+    flex-direction: column;
+}
+
+.delivery-info {
+    font-size: 0.9rem;
+    color: #a0a0ff;
+    margin-top: 5px;
+}
+
+/* Payment Section - Futuristic */
+.tabs {
+    display: flex;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(100, 100, 255, 0.3);
+}
+
+.tab {
+    background: none;
+    border: none;
+    padding: 14px 22px;
+    cursor: pointer;
+    font-weight: 500;
+    color: #a0a0ff;
+    transition: all 0.3s ease;
+    position: relative;
+    font-size: 1.1rem;
+}
+
+.tab:hover {
+    color: #00eeff;
+}
+
+.tab.active {
+    color: #00eeff;
+}
+
+.tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: #00eeff;
+    box-shadow: 0 0 10px rgba(0, 238, 255, 0.7);
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.wallet-btn, .local-btn {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(100, 100, 255, 0.3);
+    border-radius: 10px;
+    background: rgba(30, 30, 60, 0.7);
+    cursor: pointer;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: #ffffff;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.wallet-btn:hover, .local-btn:hover {
+    background: rgba(50, 50, 100, 0.9);
+    border-color: #00eeff;
+    box-shadow: 0 0 20px rgba(100, 100, 255, 0.4);
+    transform: translateY(-3px);
+}
+
+.wallet-btn i, .local-btn i {
+    font-size: 1.3rem;
+}
+
+.paypal { background: linear-gradient(135deg, #003087, #001f54); }
+.apple-pay { background: linear-gradient(135deg, #000000, #333333); }
+.google-pay { background: linear-gradient(135deg, #4285f4, #2a56c6); }
+
+.bnpl-option {
+    margin-top: 25px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(100, 100, 255, 0.3);
+}
+
+.checkbox-option {
+    display: flex;
+    align-items: flex-start;
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.checkbox-option:hover {
+    background: rgba(40, 40, 80, 0.5);
+}
+
+.checkbox-option input {
+    margin-right: 12px;
+    margin-top: 5px;
+    accent-color: #00eeff;
+}
+
+.bnpl-info {
+    display: block;
+    font-size: 0.95rem;
+    color: #a0a0ff;
+    margin-top: 5px;
+}
+
+/* Security Section - Futuristic */
+.security-info {
+    margin-bottom: 25px;
+}
+
+.security-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    padding: 15px;
+    background: rgba(30, 30, 60, 0.6);
+    border-radius: 10px;
+    border: 1px solid rgba(100, 100, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.security-item:hover {
+    background: rgba(40, 40, 80, 0.8);
+    box-shadow: 0 0 15px rgba(100, 100, 255, 0.3);
+}
+
+.security-icon {
+    margin-right: 15px;
+    font-size: 1.4rem;
+    color: #00eeff;
+    width: 30px;
+    text-align: center;
+    text-shadow: 0 0 8px rgba(0, 238, 255, 0.7);
+}
+
+.policy-link a {
+    color: #00eeff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    padding: 12px 20px;
+    border: 1px solid rgba(100, 100, 255, 0.3);
+    border-radius: 8px;
+    display: inline-block;
+    background: rgba(30, 30, 60, 0.6);
+}
+
+.policy-link a:hover {
+    text-decoration: none;
+    background: rgba(50, 50, 100, 0.9);
+    box-shadow: 0 0 15px rgba(100, 100, 255, 0.4);
+    transform: translateY(-2px);
+}
+
+/* Transparency Section - Futuristic */
+.seller-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.seller {
+    flex: 1;
+    min-width: 200px;
+    padding: 20px;
+    background: rgba(30, 30, 60, 0.6);
+    border-radius: 10px;
+    border: 1px solid rgba(100, 100, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+.seller:hover {
+    background: rgba(40, 40, 80, 0.8);
+    box-shadow: 0 0 15px rgba(100, 100, 255, 0.3);
+    transform: translateY(-3px);
+}
+
+.seller h3 a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.3rem;
+    transition: all 0.3s ease;
+}
+
+.seller h3 a:hover {
+    color: #00eeff;
+    text-shadow: 0 0 8px rgba(0, 238, 255, 0.7);
+}
+
+.support-contact p {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.1rem;
+}
+
+.support-contact i {
+    color: #00eeff;
+    width: 24px;
+    text-shadow: 0 0 5px rgba(0, 238, 255, 0.5);
+}
+
+/* Marketplace Section - Futuristic */
+.international-info {
+    margin-bottom: 25px;
+}
+
+.currency-conversion, .tax-handling {
+    margin-bottom: 15px;
+    padding: 15px;
+    background: rgba(30, 30, 60, 0.6);
+    border-radius: 10px;
+    border: 1px solid rgba(100, 100, 255, 0.2);
+}
+
+.payment-breakdown {
+    margin-top: 20px;
+    background: rgba(30, 30, 60, 0.6);
+    border-radius: 10px;
+    padding: 15px;
+    border: 1px solid rgba(100, 100, 255, 0.2);
+}
+
+.payment-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(100, 100, 255, 0.2);
+}
+
+.payment-item:last-child {
+    border-bottom: none;
+}
+
+.payment-item.platform {
+    font-weight: bold;
+    color: #00eeff;
+    border-top: 1px solid rgba(100, 100, 255, 0.3);
+    margin-top: 10px;
+    padding-top: 15px;
+}
+
+/* Confirmation Section - Futuristic */
+.confirmation-section {
+    grid-column: 1 / -1;
+    text-align: center;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.3), rgba(118, 75, 162, 0.3));
+    border-radius: 15px;
+    padding: 40px;
+    border: 1px solid rgba(100, 100, 255, 0.3);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgba(100, 100, 255, 0.3);
+}
+
+.final-total h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+    color: #00eeff;
+    text-shadow: 0 0 10px rgba(0, 238, 255, 0.7);
+}
+
+.pay-now-btn {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: white;
+    border: none;
+    padding: 18px 50px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 0 20px rgba(0, 114, 255, 0.5);
+    position: relative;
+    overflow: hidden;
+}
+
+.pay-now-btn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+    transition: 0.5s;
+}
+
+.pay-now-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 114, 255, 0.7);
+}
+
+.pay-now-btn:hover::before {
+    left: 100%;
+}
+
+.secure-notice {
+    margin-top: 20px;
+    font-size: 1rem;
+    opacity: 0.9;
+    color: #a0a0ff;
+}
+
+/* Footer - Futuristic */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 25px;
+    color: #a0a0ff;
+    border-top: 1px solid rgba(100, 100, 255, 0.3);
+    background: rgba(10, 10, 40, 0.7);
+    border-radius: 15px;
+}
+
+footer a {
+    color: #00eeff;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+footer a:hover {
+    text-decoration: underline;
+    text-shadow: 0 0 8px rgba(0, 238, 255, 0.7);
+}
+
+/* Additional Pages Styles - Futuristic */
+.policy-section, .seller-profile-section {
+    background: rgba(20, 20, 50, 0.8);
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+    border: 1px solid rgba(100, 100, 255, 0.18);
+    backdrop-filter: blur(4px);
+    margin-bottom: 30px;
+}
+
+.policy-section h2, .seller-profile-section h2 {
+    color: #00eeff;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid rgba(100, 100, 255, 0.3);
+    font-size: 2rem;
+    text-shadow: 0 0 8px rgba(0, 238, 255, 0.5);
+}
+
+.policy-content h3 {
+    margin: 25px 0 15px 0;
+    color: #ffffff;
+    font-size: 1.4rem;
+}
+
+.policy-content p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.policy-content ul {
+    margin-left: 25px;
+    margin-bottom: 25px;
+}
+
+.policy-content li {
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+.seller-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 35px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid rgba(100, 100, 255, 0.3);
+}
+
+.seller-avatar {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid rgba(100, 100, 255, 0.3);
+    box-shadow: 0 0 20px rgba(100, 100, 255, 0.3);
+}
+
+.seller-info-main h2 {
+    margin-bottom: 15px;
+    color: #ffffff;
+    font-size: 2rem;
+}
+
+.seller-rating {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.stars {
+    color: #f39c12;
+    text-shadow: 0 0 5px rgba(243, 156, 18, 0.5);
+}
+
+.location, .member-since {
+    color: #a0a0ff;
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+.seller-description {
+    margin-bottom: 35px;
+    font-size: 1.1rem;
+    line-height: 1.7;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.product-card {
+    border: 1px solid rgba(100, 100, 255, 0.3);
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    background: rgba(30, 30, 60, 0.6);
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(100, 100, 255, 0.3);
+    background: rgba(40, 40, 80, 0.8);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border: 1px solid rgba(100, 100, 255, 0.2);
+}
+
+.seller-policies ul {
+    margin-left: 25px;
+}
+
+.seller-policies li {
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: rgba(10, 10, 40, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #0072ff, #00c6ff);
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+    .container {
+        padding: 10px;
+    }
+    
+    section {
+        padding: 20px;
+    }
+    
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .cart-item {
+        flex-direction: column;
+    }
+    
+    .product-thumbnail {
+        margin-bottom: 15px;
+    }
+    
+    .seller-info {
+        flex-direction: column;
+    }
+    
+    .seller-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    header h1 {
+        font-size: 2.2rem;
+    }
+    
+    header p {
+        font-size: 1.1rem;
+    }
+}
